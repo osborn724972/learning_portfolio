@@ -73,7 +73,7 @@ learning_portfolio/
 
 ## 💾 備份說明
 
-- **本機**：`/home/runner/work/learning_portfolio/learning_portfolio/📚_學習資源/`
+- **本機**：`/home/runner/work/learning_portfolio/learning_portfolio/📚_學習資源/`（本環境示例；請替換為您裝置上的絕對路徑）
 - **GitHub**：自動同步至遠端倉庫
 - **雲端**：建議定期上傳備份至 Google Drive
 
